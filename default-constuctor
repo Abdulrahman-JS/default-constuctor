@@ -1,0 +1,30 @@
+import javax.lang.model.element.Name;
+
+class Student {
+    int age;
+    String name;
+Student(){
+    System.out.println("Student constructor");
+    name="abood";
+    age=19;
+}
+void display() {
+    System.out.println("name:"+name);
+    System.out.println("age:"+age);
+
+}
+void introduce() {
+    System.out.println(" your name:"+name);
+    System.out.println("your age:"+age);
+}
+}
+
+class Scratch {
+    public static void main(String[] args) {
+        Student s1=new  Student();
+s1.display();
+
+
+
+    }
+}
